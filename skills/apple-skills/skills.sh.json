@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Apple Design System",
+      "description": "Apple-grade UI craft, iPhone and iPad interface design, and the Liquid Glass material (current as of iOS / macOS 27).",
+      "skills": [
+        "liquid-glass",
+        "apple-ui",
+        "ios",
+        "icon-composer"
+      ]
+    }
+  ]
+}
